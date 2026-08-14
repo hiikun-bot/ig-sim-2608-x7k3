@@ -1,0 +1,1004 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>008 GOOD NEW Design様 Instagram運用 3か月シミュレーション | HARUKA FILM</title>
+<link rel="stylesheet" href="./_design-system/deck-styles.css" />
+<style>deck-stage:not(:defined){visibility:hidden}</style>
+<style>
+  /* =========================================================
+     008 ローカルスタイル — GOOD NEW Design Instagram運用
+     3か月フォロワー増加シミュレーション(提案資料)
+     ========================================================= */
+
+  .muted { color: var(--color-slate); }
+
+  /* ============================================================
+     【統一グリッド】X/Y 軸を全スライド共通に揃える(005/007 と同一)
+       上端 56px / 左右 100px / 下端 100px
+     ============================================================ */
+  deck-stage .slide-paper { padding: 56px 100px 100px !important; }
+  deck-stage .deck-header { margin-bottom: 24px !important; }
+  deck-stage .slide-h2 {
+    font-size: 56px !important;
+    line-height: 1.2 !important;
+    margin: 0 0 14px !important;
+  }
+  deck-stage .slide-lead {
+    font-size: 24px !important;
+    line-height: 1.6 !important;
+    margin: 0 0 26px !important;
+    max-width: none !important;
+  }
+  deck-stage .deck-footer { left: 100px !important; right: 100px !important; }
+
+  /* ============================================================
+     表紙の差し替え見出し
+     ============================================================ */
+  .cover__system {
+    font-family: var(--font-en);
+    font-weight: 700;
+    font-size: 22px;
+    letter-spacing: 0.42em;
+    color: var(--color-brand-teal);
+    margin: 0 0 22px;
+  }
+
+  /* ============================================================
+     pg01 アカウントの目的 — コンセプトバンド + ターゲット 4 枚
+     ============================================================ */
+  .concept-band {
+    display: flex; align-items: center; justify-content: center; gap: 28px;
+    background: var(--color-mist-teal);
+    border: 1px solid var(--color-mist-gray);
+    border-radius: 14px;
+    padding: 30px 48px;
+    margin-bottom: 36px;
+  }
+  .concept-band__item {
+    font-size: 27px; font-weight: 700; letter-spacing: 0.04em;
+    color: var(--color-ink); white-space: nowrap;
+  }
+  .concept-band__op {
+    font-family: var(--font-en); font-weight: 700; font-size: 30px;
+    color: var(--color-brand-teal);
+  }
+  .concept-band__goal {
+    font-size: 27px; font-weight: 700; color: var(--color-deep-teal); white-space: nowrap;
+  }
+  .target-head {
+    font-family: var(--font-en); font-size: 15px; font-weight: 700;
+    letter-spacing: 0.32em; text-transform: uppercase; color: var(--color-deep-teal);
+    display: flex; align-items: center; gap: 16px; margin: 0 0 20px;
+  }
+  .target-head .ja { font-family: var(--font-jp); font-size: 21px; letter-spacing: 0.08em; color: var(--color-ink); }
+  .target-head::after { content: ""; flex: 1; height: 1px; background: var(--color-mist-gray); }
+  .target-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  .target-card {
+    background: var(--color-white);
+    border: 1px solid var(--color-mist-gray);
+    border-top: 5px solid var(--color-brand-teal);
+    border-radius: 12px;
+    padding: 26px 26px 28px;
+    display: flex; flex-direction: column; gap: 12px;
+    box-shadow: 0 6px 20px rgba(15, 61, 58, 0.06);
+  }
+  .target-card .ico { font-size: 40px; line-height: 1; }
+  .target-card__title { margin: 0; font-size: 24px; font-weight: 700; line-height: 1.35; color: var(--color-ink); }
+  .target-card__sub { margin: 0; font-size: 20px; line-height: 1.55; color: var(--color-slate); }
+
+  /* ============================================================
+     pg02 リール設計 — 5 ステップ + CTA バンド
+     ============================================================ */
+  .reel-steps {
+    display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px;
+    position: relative; padding-top: 16px; margin-bottom: 34px;
+  }
+  .reel-step {
+    background: var(--color-white);
+    border: 1px solid var(--color-mist-gray);
+    border-radius: 12px;
+    padding: 24px 22px 26px;
+    display: flex; flex-direction: column; gap: 10px;
+    box-shadow: 0 6px 20px rgba(15, 61, 58, 0.06);
+  }
+  .reel-step__no {
+    font-family: var(--font-en); font-weight: 700; font-size: 20px;
+    letter-spacing: 0.12em; color: var(--color-brand-teal);
+  }
+  .reel-step__title { margin: 0; font-size: 24px; font-weight: 700; line-height: 1.35; color: var(--color-ink); }
+  .reel-step__sub { margin: 0; font-size: 20px; line-height: 1.55; color: var(--color-slate); }
+  .cta-band {
+    display: flex; align-items: center; gap: 26px;
+    background: var(--color-abyss-teal);
+    border-radius: 14px;
+    padding: 28px 44px;
+    box-shadow: 0 16px 40px rgba(15, 61, 58, 0.18);
+  }
+  .cta-band__tag {
+    font-family: var(--font-en); font-weight: 700; font-size: 17px;
+    letter-spacing: 0.28em; color: var(--color-brand-teal); white-space: nowrap;
+  }
+  .cta-band__line { margin: 0; font-size: 25px; font-weight: 700; letter-spacing: 0.03em; color: var(--color-ivory); }
+  .cta-band__note { margin-left: auto; font-size: 20px; color: rgba(250, 253, 252, 0.78); white-space: nowrap; }
+
+  /* ============================================================
+     pg03 前提条件 — 事実 / 仮定の 2 カラム
+     ============================================================ */
+  .fact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-bottom: 26px; }
+  .fact-card {
+    background: var(--color-white);
+    border: 1px solid var(--color-mist-gray);
+    border-top: 5px solid var(--color-deep-teal);
+    border-radius: 12px;
+    padding: 28px 36px 30px;
+    box-shadow: 0 6px 20px rgba(15, 61, 58, 0.06);
+  }
+  .fact-card--assume { border-top-color: var(--color-brand-teal); }
+  .fact-card__eyebrow {
+    display: flex; align-items: center; gap: 12px;
+    font-family: var(--font-en); font-size: 14px; font-weight: 700;
+    letter-spacing: 0.28em; text-transform: uppercase; color: var(--color-deep-teal);
+    margin-bottom: 6px;
+  }
+  .fact-card__eyebrow .ja { font-family: var(--font-jp); font-size: 20px; letter-spacing: 0.08em; color: var(--color-slate); }
+  .fact-card__title { margin: 0 0 18px; font-size: 28px; font-weight: 700; line-height: 1.3; color: var(--color-ink); }
+  .fact-card ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 13px; }
+  .fact-card li {
+    font-size: 22px; line-height: 1.5; color: var(--color-ink);
+    padding-left: 26px; position: relative;
+  }
+  .fact-card li::before {
+    content: ""; position: absolute; left: 0; top: 15px;
+    width: 14px; height: 1px; background: var(--color-brand-teal);
+  }
+  .fact-card li b { color: var(--color-deep-teal); }
+  .note-band {
+    display: flex; align-items: center; gap: 18px;
+    background: var(--color-mist-teal);
+    border: 1px solid var(--color-mist-gray);
+    border-radius: 12px;
+    padding: 20px 32px;
+  }
+  .note-band .ico { font-size: 28px; line-height: 1; }
+  .note-band p { margin: 0; font-size: 22px; line-height: 1.5; color: var(--color-ink); }
+
+  /* ============================================================
+     pg04 フォロワー獲得の流れ — サンキー図(横流れ)
+       帯の太さはイメージ(実比率 2.5%/8% では細すぎるため誇張)
+       座標系: .sankey 実寸 1720×590 に SVG viewBox を 1:1 対応
+     ============================================================ */
+  .sankey { position: relative; height: 590px; margin-bottom: 18px; }
+  .sankey__svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .sankey-node {
+    position: absolute;
+    display: flex; flex-direction: column; justify-content: center; gap: 6px;
+    background: var(--color-white);
+    border: 1px solid var(--color-mist-gray);
+    border-radius: 14px;
+    padding: 0 30px;
+    box-shadow: 0 6px 20px rgba(15, 61, 58, 0.10);
+  }
+  .sankey-node--goal { background: var(--color-abyss-teal); border-color: var(--color-abyss-teal); }
+  .sankey-node__lbl {
+    font-family: var(--font-en); font-size: 14px; font-weight: 700;
+    letter-spacing: 0.28em; text-transform: uppercase; color: var(--color-brand-teal);
+  }
+  .sankey-node__num {
+    font-family: var(--font-en); font-weight: 700; font-size: 48px; letter-spacing: 0.01em;
+    line-height: 1; color: var(--color-deep-teal); white-space: nowrap;
+  }
+  .sankey-node--goal .sankey-node__num { font-size: 44px; color: var(--color-brand-teal); }
+  .sankey-node__num .u { font-family: var(--font-jp); font-size: 24px; font-weight: 700; margin-left: 4px; }
+  .sankey-node__name { font-size: 25px; font-weight: 700; line-height: 1.3; color: var(--color-ink); }
+  .sankey-node--goal .sankey-node__name { color: var(--color-ivory); }
+  .sankey-node__sub { font-size: 20px; line-height: 1.5; color: var(--color-slate); }
+  .sankey-node--goal .sankey-node__sub { color: rgba(250, 253, 252, 0.78); }
+  .sankey__rate {
+    position: absolute; transform: translateX(-50%);
+    font-family: var(--font-en); font-weight: 700; font-size: 20px; letter-spacing: 0.02em;
+    color: var(--color-deep-teal);
+    background: var(--color-ivory);
+    border: 1px solid var(--color-brand-teal);
+    padding: 8px 16px; border-radius: 999px; white-space: nowrap;
+    box-shadow: 0 4px 14px rgba(15, 61, 58, 0.10);
+  }
+  .sankey__rate .ja { font-family: var(--font-jp); font-weight: 500; font-size: 20px; color: var(--color-slate); margin-left: 6px; }
+  .sankey__loss {
+    position: absolute; font-size: 20px; line-height: 1.4; color: var(--color-slate); white-space: nowrap;
+  }
+  .sankey__loss b { color: var(--color-ink); font-family: var(--font-en); font-size: 22px; }
+
+  /* ============================================================
+     pg05 4 つのシナリオ — 右肩上がりのロードマップ
+       座標系: .roadmap 実寸 1720×720 に絶対配置
+     ============================================================ */
+  .roadmap { position: relative; height: 690px; }
+  .roadmap__svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .rm-card {
+    position: absolute; width: 385px; height: 300px;
+    box-sizing: border-box;
+    display: flex; flex-direction: column;
+    background: var(--color-white);
+    border: 1px solid var(--color-mist-gray);
+    border-radius: 14px;
+    padding: 20px 26px 18px;
+    box-shadow: 0 6px 20px rgba(15, 61, 58, 0.08);
+  }
+  .rm-card--std {
+    background: linear-gradient(150deg, #1F7068 0%, var(--color-abyss-teal) 60%, #0F3D3A 100%);
+    border-color: var(--color-abyss-teal);
+    box-shadow: 0 18px 44px rgba(15, 61, 58, 0.24);
+  }
+  .rm-head { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+  .rm-head__no {
+    width: 44px; height: 44px; border-radius: 50%; flex: none;
+    display: grid; place-items: center;
+    border: 2px solid var(--color-brand-teal);
+    font-family: var(--font-en); font-weight: 700; font-size: 20px;
+    color: var(--color-deep-teal); background: var(--color-white);
+  }
+  .rm-card--min .rm-head__no { border-color: var(--color-mist-gray); color: var(--color-slate); }
+  .rm-card--std .rm-head__no { background: var(--color-brand-teal); border-color: var(--color-brand-teal); color: var(--color-abyss-teal); }
+  .rm-head__name { font-size: 25px; font-weight: 700; color: var(--color-ink); white-space: nowrap; }
+  .rm-card--std .rm-head__name { color: var(--color-ivory); }
+  .rm-head__tag {
+    margin-left: auto; padding: 5px 12px; border-radius: 999px; white-space: nowrap;
+    font-size: 16px; font-weight: 700; letter-spacing: 0.06em;
+    background: var(--color-brand-teal); color: var(--color-abyss-teal);
+  }
+  .rm-head__tag--buzz { background: transparent; border: 1px solid var(--color-brand-teal); color: var(--color-deep-teal); }
+  .rm-card__num {
+    font-family: var(--font-en); font-weight: 700; letter-spacing: -0.01em;
+    line-height: 1; color: var(--color-deep-teal); white-space: nowrap;
+  }
+  .rm-card--n1 .rm-card__num { font-size: 40px; color: var(--color-slate); }
+  .rm-card--n2 .rm-card__num { font-size: 48px; }
+  .rm-card--n3 .rm-card__num { font-size: 64px; color: var(--color-brand-teal); }
+  .rm-card--n4 .rm-card__num { font-size: 58px; }
+  .rm-card__num .u { font-family: var(--font-jp); font-size: 22px; font-weight: 700; margin-left: 4px; }
+  .rm-card__lbl { margin: 6px 0 0; font-size: 17px; letter-spacing: 0.04em; color: var(--color-slate); }
+  .rm-card--std .rm-card__lbl { color: rgba(250, 253, 252, 0.72); }
+  .rm-rows { margin-top: auto; border-top: 1px solid var(--color-mist-gray); }
+  .rm-card--std .rm-rows { border-top-color: rgba(250, 253, 252, 0.24); }
+  .rm-row {
+    display: flex; justify-content: space-between; align-items: center; gap: 14px;
+    padding: 9px 0; font-size: 20px;
+    border-bottom: 1px solid var(--color-mist-gray);
+  }
+  .rm-card--std .rm-row { border-bottom-color: rgba(250, 253, 252, 0.24); }
+  .rm-row:last-child { border-bottom: none; padding-bottom: 0; }
+  .rm-row__lbl { color: var(--color-slate); white-space: nowrap; }
+  .rm-card--std .rm-row__lbl { color: rgba(250, 253, 252, 0.72); }
+  .rm-row__val { font-family: var(--font-en); font-weight: 700; font-size: 21px; color: var(--color-ink); white-space: nowrap; }
+  .rm-card--std .rm-row__val { color: var(--color-ivory); }
+  .rm-note { position: absolute; width: 420px; }
+  .rm-note__profile { margin: 0 0 4px; font-size: 20px; color: var(--color-slate); }
+  .rm-note__profile b { font-family: var(--font-en); font-size: 21px; color: var(--color-ink); }
+  .rm-note__desc { margin: 0; font-size: 20px; line-height: 1.45; color: var(--color-slate); }
+  /* ============================================================
+     pg06 評価基準 — 判定レンジ + 質の二軸
+     ============================================================ */
+  .judge-wrap { display: grid; grid-template-columns: 1.25fr 1fr; gap: 40px; align-items: start; }
+  .judge-list { display: grid; gap: 14px; }
+  .judge-row {
+    display: grid; grid-template-columns: 250px 1fr; gap: 24px; align-items: center;
+    background: var(--color-white);
+    border: 1px solid var(--color-mist-gray);
+    border-radius: 12px;
+    padding: 18px 28px;
+  }
+  .judge-row--pass { background: var(--color-mist-teal); border-color: var(--color-brand-teal); }
+  .judge-row__range {
+    font-family: var(--font-en); font-weight: 700; font-size: 30px; letter-spacing: 0.01em;
+    color: var(--color-deep-teal); white-space: nowrap;
+  }
+  .judge-row__range .u { font-family: var(--font-jp); font-size: 19px; color: var(--color-slate); margin-left: 4px; }
+  .judge-row__verdict { font-size: 23px; font-weight: 700; color: var(--color-ink); }
+  .judge-row__verdict .sub { display: block; font-size: 20px; font-weight: 500; color: var(--color-slate); margin-top: 2px; }
+  .quality-card {
+    background: var(--color-abyss-teal);
+    border-radius: 14px;
+    padding: 34px 38px 36px;
+    display: flex; flex-direction: column; gap: 16px;
+    box-shadow: 0 16px 40px rgba(15, 61, 58, 0.18);
+  }
+  .quality-card__eyebrow {
+    font-family: var(--font-en); font-size: 14px; font-weight: 700;
+    letter-spacing: 0.28em; text-transform: uppercase; color: var(--color-brand-teal);
+  }
+  .quality-card__title { margin: 0; font-size: 29px; font-weight: 700; line-height: 1.4; color: var(--color-ivory); }
+  .quality-card__body { margin: 0; font-size: 21px; line-height: 1.65; color: rgba(250, 253, 252, 0.82); }
+  .quality-card__ex {
+    margin-top: 6px; padding: 18px 22px;
+    background: rgba(250, 253, 252, 0.08);
+    border-left: 3px solid var(--color-brand-teal);
+    border-radius: 6px;
+    font-size: 20px; line-height: 1.6; color: var(--color-ivory);
+  }
+
+  /* ============================================================
+     pg07 月 4 本 → 月 8 本 — フェーズ + 期待効果
+     ============================================================ */
+  .scale-wrap { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; align-items: start; }
+  .phase-list { display: grid; gap: 20px; }
+  .phase-card {
+    background: var(--color-white);
+    border: 1px solid var(--color-mist-gray);
+    border-left: 6px solid var(--color-brand-teal);
+    border-radius: 12px;
+    padding: 24px 32px 26px;
+    box-shadow: 0 6px 20px rgba(15, 61, 58, 0.06);
+  }
+  .phase-card--next { border-left-color: var(--color-deep-teal); }
+  .phase-card__eyebrow {
+    font-family: var(--font-en); font-size: 14px; font-weight: 700;
+    letter-spacing: 0.28em; text-transform: uppercase; color: var(--color-deep-teal);
+    display: flex; align-items: center; gap: 14px; margin-bottom: 8px;
+  }
+  .phase-card__eyebrow .ja { font-family: var(--font-jp); font-size: 20px; letter-spacing: 0.06em; color: var(--color-slate); }
+  .phase-card__title { margin: 0 0 10px; font-size: 27px; font-weight: 700; line-height: 1.3; color: var(--color-ink); }
+  .phase-card__title em { font-style: normal; color: var(--color-deep-teal); }
+  .phase-card ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
+  .phase-card li {
+    font-size: 21px; line-height: 1.5; color: var(--color-ink);
+    padding-left: 24px; position: relative;
+  }
+  .phase-card li::before {
+    content: ""; position: absolute; left: 0; top: 14px;
+    width: 13px; height: 1px; background: var(--color-brand-teal);
+  }
+  .fx-card {
+    background: var(--color-mist-teal);
+    border: 1px solid var(--color-mist-gray);
+    border-radius: 14px;
+    padding: 28px 34px 30px;
+  }
+  .fx-card__title {
+    margin: 0 0 16px; font-size: 24px; font-weight: 700; color: var(--color-ink);
+    display: flex; align-items: center; gap: 12px;
+  }
+  .fx-card ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 13px; counter-reset: fx; }
+  .fx-card ol li {
+    counter-increment: fx;
+    font-size: 21px; line-height: 1.5; color: var(--color-ink);
+    padding-left: 44px; position: relative;
+  }
+  .fx-card ol li::before {
+    content: counter(fx, decimal-leading-zero);
+    position: absolute; left: 0; top: 1px;
+    font-family: var(--font-en); font-weight: 700; font-size: 20px;
+    color: var(--color-brand-teal);
+  }
+  .fx-card__note {
+    margin: 18px 0 0; padding-top: 16px;
+    border-top: 1px solid var(--color-mist-gray);
+    font-size: 20px; line-height: 1.6; color: var(--color-slate);
+  }
+  .fx-card__note b { color: var(--color-deep-teal); }
+
+  /* ============================================================
+     pg08 毎月確認する KPI — 2 カラム × 7 項目
+     ============================================================ */
+  .kpi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 28px; }
+  .kpi-item {
+    display: grid; grid-template-columns: 64px 1fr; gap: 22px; align-items: center;
+    background: var(--color-white);
+    border: 1px solid var(--color-mist-gray);
+    border-radius: 12px;
+    padding: 20px 28px;
+  }
+  .kpi-item__no {
+    font-family: var(--font-en); font-weight: 700; font-size: 38px; line-height: 1;
+    color: var(--color-brand-teal); text-align: center;
+  }
+  .kpi-item__title { margin: 0 0 3px; font-size: 24px; font-weight: 700; line-height: 1.3; color: var(--color-ink); }
+  .kpi-item__sub { margin: 0; font-size: 20px; line-height: 1.5; color: var(--color-slate); }
+  .kpi-item--wide { grid-column: 1 / -1; grid-template-columns: 64px 1fr auto; }
+  .kpi-item__tag {
+    font-family: var(--font-en); font-weight: 700; font-size: 18px; letter-spacing: 0.1em;
+    color: var(--color-deep-teal);
+    background: rgba(78, 205, 196, 0.16);
+    padding: 10px 20px; border-radius: 999px; white-space: nowrap;
+  }
+
+  /* ============================================================
+     pg09 改善の打ち手 — 5 行リスト
+     ============================================================ */
+  .act-list { display: grid; gap: 16px; }
+  .act-row {
+    display: grid; grid-template-columns: 60px 380px 1fr; gap: 26px; align-items: center;
+    background: var(--color-white);
+    border: 1px solid var(--color-mist-gray);
+    border-radius: 12px;
+    padding: 20px 30px;
+  }
+  .act-row__icon {
+    width: 56px; height: 56px; display: grid; place-items: center; font-size: 30px;
+    background: var(--color-mist-teal); border-radius: 10px;
+  }
+  .act-row__title { margin: 0; font-size: 25px; font-weight: 700; line-height: 1.3; color: var(--color-ink); }
+  .act-row__sub { margin: 0; font-size: 20px; line-height: 1.55; color: var(--color-slate); }
+
+  /* ============================================================
+     pg10 進め方のお約束 — 3 カード + 締めバンド
+     ============================================================ */
+  .promise-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-bottom: 36px; }
+  .promise-card {
+    background: var(--color-white);
+    border: 1px solid var(--color-mist-gray);
+    border-top: 5px solid var(--color-brand-teal);
+    border-radius: 12px;
+    padding: 28px 32px 30px;
+    display: flex; flex-direction: column; gap: 12px;
+    box-shadow: 0 6px 20px rgba(15, 61, 58, 0.06);
+  }
+  .promise-card__no {
+    font-family: var(--font-en); font-weight: 700; font-size: 17px;
+    letter-spacing: 0.28em; color: var(--color-deep-teal);
+  }
+  .promise-card__title { margin: 0; font-size: 26px; font-weight: 700; line-height: 1.4; color: var(--color-ink); }
+  .promise-card__body { margin: 0; font-size: 20px; line-height: 1.6; color: var(--color-slate); }
+  .sum-close {
+    display: flex; align-items: center; justify-content: center; gap: 30px;
+    background: var(--color-abyss-teal);
+    border-radius: 16px;
+    padding: 30px 48px;
+    box-shadow: 0 16px 40px rgba(15, 61, 58, 0.20);
+  }
+  .sum-close__logo {
+    font-family: var(--font-en); font-weight: 700; font-size: 20px;
+    letter-spacing: 0.28em; color: var(--color-brand-teal); white-space: nowrap;
+  }
+  .sum-close__line {
+    margin: 0; font-size: 30px; font-weight: 700; letter-spacing: 0.04em;
+    color: var(--color-ivory);
+  }
+</style>
+</head>
+<body>
+
+<deck-stage>
+
+<!-- ============================================================
+     01 / 表紙 — GOOD NEW Design Instagram運用シミュレーション
+     ============================================================ -->
+<section id="s01" class="cover">
+  <div class="cover__bg"></div>
+  <div class="cover__center">
+    <p class="cover__system">GOOD NEW DESIGN × HARUKA FILM</p>
+    <div class="cover__title-sub">Instagram運用 3か月シミュレーション</div>
+    <h1 class="cover__title" style="font-size: 84px; line-height: 1.28; letter-spacing: 0.06em; white-space: normal;">フォロワーの「数」より、<br>仕事につながる「質」を。</h1>
+  </div>
+  <div class="cover__logo">
+    <img src="./_design-system/assets/logo.png" alt="HARUKA FILM" />
+  </div>
+  <div class="cover__meta">
+    <span>INSTAGRAM GROWTH SIMULATION</span>
+    <span class="cover__meta-line">フォロワー増加シミュレーション / ご提案資料</span>
+  </div>
+</section>
+
+<!-- ============================================================
+     02 / アカウントの目的 — ポータル型
+     ============================================================ -->
+<section id="s02" class="slide-paper s02">
+  <div class="deck-header">
+    <span class="deck-header__pg">01</span>
+    <span class="deck-header__title">アカウントの目的</span>
+    <span class="deck-header__rule"></span>
+  </div>
+  <h2 class="slide-h2">目指すのは、実績を回遊できる <span class="t-mark">ポータル型アカウント</span>。</h2>
+  <p class="slide-lead">単にフォロワーを増やすことが目的ではありません。制作してきたクリエイティブとオリジナル作品を、Pinterest のように幅広く閲覧できる「実績の棚」をつくります。</p>
+
+  <div class="concept-band">
+    <span class="concept-band__item">これまでの制作実績</span>
+    <span class="concept-band__op">×</span>
+    <span class="concept-band__item">オリジナルクリエイティブ</span>
+    <span class="concept-band__op">=</span>
+    <span class="concept-band__goal">閲覧して回遊できる、実績ポータル</span>
+  </div>
+
+  <div class="target-head t-eyebrow">MAIN TARGET<span class="ja">届けたい 4 つの相手</span></div>
+  <div class="target-grid">
+    <div class="target-card">
+      <span class="ico">🏢</span>
+      <h3 class="target-card__title">広告代理店の担当者</h3>
+      <p class="target-card__sub">案件ごとに制作パートナーを探している</p>
+    </div>
+    <div class="target-card">
+      <span class="ico">📈</span>
+      <h3 class="target-card__title">マーケティング担当者</h3>
+      <p class="target-card__sub">施策に合うクリエイティブの引き出しが欲しい</p>
+    </div>
+    <div class="target-card">
+      <span class="ico">📣</span>
+      <h3 class="target-card__title">企業の広報担当者</h3>
+      <p class="target-card__sub">自社発信の品質を上げる参考例を探している</p>
+    </div>
+    <div class="target-card">
+      <span class="ico">🔍</span>
+      <h3 class="target-card__title">制作会社を探す担当者</h3>
+      <p class="target-card__sub">実績を見て発注先を比較・検討している</p>
+    </div>
+  </div>
+
+  <div class="deck-footer"><span>GOOD NEW DESIGN × HARUKA FILM</span><span class="pg">01 / 10</span></div>
+</section>
+
+<!-- ============================================================
+     03 / リール設計 — 意図と変化を語る 5 ステップ
+     ============================================================ -->
+<section id="s03" class="slide-paper s03">
+  <div class="deck-header">
+    <span class="deck-header__pg">02</span>
+    <span class="deck-header__title">リール設計</span>
+    <span class="deck-header__rule"></span>
+  </div>
+  <h2 class="slide-h2">作品ではなく、<span class="t-mark">意図と変化</span> を語るリール。</h2>
+  <p class="slide-lead">完成品を見せるだけでは差がつきません。1 本ごとに「なぜこう作ったか」を語り、見終わった人をプロフィールへ案内します。</p>
+
+  <div class="reel-steps">
+    <div class="reel-step">
+      <span class="reel-step__no">STEP 01</span>
+      <h3 class="reel-step__title">課題</h3>
+      <p class="reel-step__sub">どんな課題に対して制作したのか</p>
+    </div>
+    <div class="reel-step">
+      <span class="reel-step__no">STEP 02</span>
+      <h3 class="reel-step__title">意図</h3>
+      <p class="reel-step__sub">どんな狙いでデザインしたのか</p>
+    </div>
+    <div class="reel-step">
+      <span class="reel-step__no">STEP 03</span>
+      <h3 class="reel-step__title">工夫</h3>
+      <p class="reel-step__sub">どの部分に仕掛けがあるのか</p>
+    </div>
+    <div class="reel-step">
+      <span class="reel-step__no">STEP 04</span>
+      <h3 class="reel-step__title">変化</h3>
+      <p class="reel-step__sub">制作の前後で何が変わったのか</p>
+    </div>
+    <div class="reel-step">
+      <span class="reel-step__no">STEP 05</span>
+      <h3 class="reel-step__title">署名</h3>
+      <p class="reel-step__sub">作ったのは GOOD NEW Design であること</p>
+    </div>
+  </div>
+
+  <div class="cta-band">
+    <span class="cta-band__tag">CTA</span>
+    <p class="cta-band__line">末尾で、プロフィールと制作実績へ誘導。</p>
+    <span class="cta-band__note">CTA = 視聴者に次の行動を促す案内</span>
+  </div>
+
+  <div class="deck-footer"><span>GOOD NEW DESIGN × HARUKA FILM</span><span class="pg">02 / 10</span></div>
+</section>
+
+<!-- ============================================================
+     04 / 前提条件 — 事実と仮定を分ける
+     ============================================================ -->
+<section id="s04" class="slide-paper s04">
+  <div class="deck-header">
+    <span class="deck-header__pg">03</span>
+    <span class="deck-header__title">前提条件</span>
+    <span class="deck-header__rule"></span>
+  </div>
+  <h2 class="slide-h2"><span class="t-mark">事実</span> と <span class="t-mark">仮定</span> を、分けて設計します。</h2>
+  <p class="slide-lead">運用計画は決定事項。率(パーセント)はすべて今回の計画のための仮定値で、運用しながら実測値に置き換えていきます。</p>
+
+  <div class="fact-grid">
+    <div class="fact-card">
+      <div class="fact-card__eyebrow">FACT<span class="ja">運用計画(決定事項)</span></div>
+      <h3 class="fact-card__title">3か月 × 月8投稿で検証する</h3>
+      <ul>
+        <li>運用期間:<b>3か月</b></li>
+        <li>リール動画:月4本 = 合計 <b>12本</b></li>
+        <li>フィード投稿:月4本 = 合計 <b>12本</b></li>
+        <li>広告出稿なし・オーガニックのみ</li>
+        <li>既存フォロワー数は考慮せず純増で評価</li>
+      </ul>
+    </div>
+    <div class="fact-card fact-card--assume">
+      <div class="fact-card__eyebrow">ASSUMPTION<span class="ja">仮定値(実測で更新)</span></div>
+      <h3 class="fact-card__title">率はすべて仮置きの数字</h3>
+      <ul>
+        <li>プロフィール遷移率:リーチの <b>2.0〜3.0%</b></li>
+        <li>フォロー転換率:アクセスの <b>5〜10%</b></li>
+        <li>リーチ獲得はリールが主担当</li>
+        <li>フィードは「フォロー判断の材料」役</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="note-band">
+    <span class="ico">⚠️</span>
+    <p>本資料の数値は<b>成果を保証するものではなく</b>、今回の運用計画における仮定値です。1か月目から実測値で差し替えて精度を上げます。</p>
+  </div>
+
+  <div class="deck-footer"><span>GOOD NEW DESIGN × HARUKA FILM</span><span class="pg">03 / 10</span></div>
+</section>
+
+<!-- ============================================================
+     05 / フォロワー獲得の流れ — 3 ステップファネル
+     ============================================================ -->
+<section id="s05" class="slide-paper s05">
+  <div class="deck-header">
+    <span class="deck-header__pg">04</span>
+    <span class="deck-header__title">フォロワー獲得の流れ</span>
+    <span class="deck-header__rule"></span>
+  </div>
+  <h2 class="slide-h2">30,000 のリーチが、<span class="t-mark">約 60 人</span> のフォロワーになる。</h2>
+  <p class="slide-lead">太い流れのほとんどは途中で離れていき、細く残った先がフォロワーです(灰色 = 離脱)。数値は標準シナリオの仮定値です。</p>
+
+  <div class="sankey">
+    <svg class="sankey__svg" viewBox="0 0 1720 590" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="flowTealA" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="rgba(78, 205, 196, 0.45)" />
+          <stop offset="1" stop-color="rgba(78, 205, 196, 0.30)" />
+        </linearGradient>
+        <linearGradient id="flowTealB" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="rgba(78, 205, 196, 0.40)" />
+          <stop offset="1" stop-color="rgba(31, 112, 104, 0.55)" />
+        </linearGradient>
+        <linearGradient id="lossGray" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="rgba(107, 124, 124, 0.32)" />
+          <stop offset="1" stop-color="rgba(107, 124, 124, 0.05)" />
+        </linearGradient>
+      </defs>
+      <!-- リーチ → プロフィール(残る流れ) -->
+      <path d="M300,10 L710,10 L710,230 L300,230 Z" fill="url(#flowTealA)" />
+      <!-- リーチ → 離脱(見ただけ) -->
+      <path d="M300,230 C620,230 920,340 920,590 L580,590 C580,440 500,566 300,570 Z" fill="url(#lossGray)" />
+      <!-- プロフィール → フォロー(残る流れ) -->
+      <path d="M1010,10 L1420,10 L1420,140 L1010,140 Z" fill="url(#flowTealB)" />
+      <!-- プロフィール → 離脱(フォローせず) -->
+      <path d="M1010,140 C1200,140 1350,260 1350,590 L1260,590 C1260,390 1170,238 1010,230 Z" fill="url(#lossGray)" />
+    </svg>
+
+    <div class="sankey-node" style="left: 0; top: 10px; width: 300px; height: 560px;">
+      <span class="sankey-node__lbl">REACH</span>
+      <span class="sankey-node__num">30,000</span>
+      <span class="sankey-node__name">総リーチ(3か月)</span>
+      <span class="sankey-node__sub">発見タブ・リール面でリールが視聴される</span>
+    </div>
+    <div class="sankey-node" style="left: 710px; top: 10px; width: 300px; height: 220px;">
+      <span class="sankey-node__lbl">PROFILE</span>
+      <span class="sankey-node__num">750</span>
+      <span class="sankey-node__name">プロフィールアクセス</span>
+      <span class="sankey-node__sub">「誰が作ったか」で遷移</span>
+    </div>
+    <div class="sankey-node sankey-node--goal" style="left: 1420px; top: 10px; width: 300px; height: 130px;">
+      <span class="sankey-node__lbl">FOLLOW</span>
+      <span class="sankey-node__num">約 60<span class="u">人</span></span>
+      <span class="sankey-node__sub">フォロワー純増(合格ライン)</span>
+    </div>
+
+    <span class="sankey__rate" style="left: 505px; top: 88px;">× 2.5%<span class="ja">遷移率(仮定)</span></span>
+    <span class="sankey__rate" style="left: 1215px; top: 44px;">× 8%<span class="ja">転換率(仮定)</span></span>
+
+    <span class="sankey__loss" style="left: 950px; top: 538px;">見ただけで離脱 <b>約 29,250</b></span>
+    <span class="sankey__loss" style="left: 1385px; top: 538px;">フォローせず <b>約 690</b></span>
+  </div>
+
+  <div class="note-band">
+    <span class="ico">💡</span>
+    <p>帯の太さは流れのイメージです(実際の比率 2.5%・8% では細すぎるため誇張)。だからこそ、<b>1 本ごとの意図の語りとプロフィールの受け皿</b>が効いてきます。</p>
+  </div>
+
+  <div class="deck-footer"><span>GOOD NEW DESIGN × HARUKA FILM</span><span class="pg">04 / 10</span></div>
+</section>
+
+<!-- ============================================================
+     06 / 4 つのシナリオ — 最低・慎重・標準・挑戦
+     ============================================================ -->
+<section id="s06" class="slide-paper slide-paper--tinted s06">
+  <div class="deck-header">
+    <span class="deck-header__pg">05</span>
+    <span class="deck-header__title">4 つのシナリオ</span>
+    <span class="deck-header__rule"></span>
+  </div>
+  <h2 class="slide-h2">3か月で <span class="t-mark">純増 60 人</span> を、合格ラインに。</h2>
+  <p class="slide-lead">月4本のリールを3か月運用した場合の仮定値シミュレーション。12本のうち 1〜2 本が大きく伸びれば、純増 300 人以上を目指します。</p>
+
+  <div class="roadmap">
+    <svg class="roadmap__svg" viewBox="0 0 1720 690" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <marker id="rmArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 Z" fill="#1F7068" />
+        </marker>
+      </defs>
+      <line x1="391" y1="418" x2="435" y2="352" stroke="#1F7068" stroke-width="4" marker-end="url(#rmArrow)" />
+      <line x1="836" y1="325" x2="880" y2="258" stroke="#1F7068" stroke-width="4" marker-end="url(#rmArrow)" />
+      <line x1="1281" y1="228" x2="1325" y2="162" stroke="#1F7068" stroke-width="4" marker-end="url(#rmArrow)" />
+    </svg>
+
+    <div class="rm-card rm-card--min rm-card--n1" style="left: 0; top: 280px;">
+      <div class="rm-head"><span class="rm-head__no">1</span><span class="rm-head__name">最低シナリオ</span></div>
+      <div class="rm-card__num">0〜5<span class="u">人</span></div>
+      <p class="rm-card__lbl">3か月のフォロワー純増</p>
+      <div class="rm-rows">
+        <div class="rm-row"><span class="rm-row__lbl">平均リーチ</span><span class="rm-row__val">200〜300</span></div>
+        <div class="rm-row"><span class="rm-row__lbl">総リーチ(3か月)</span><span class="rm-row__val">2,400〜3,600</span></div>
+      </div>
+    </div>
+    <div class="rm-note" style="left: 0; top: 594px;">
+      <p class="rm-note__profile">プロフィールアクセス <b>約 20〜40</b></p>
+      <p class="rm-note__desc">企画や導線が機能せず、フォロワー増加につながらなかった場合。</p>
+    </div>
+
+    <div class="rm-card rm-card--n2" style="left: 445px; top: 186px;">
+      <div class="rm-head"><span class="rm-head__no">2</span><span class="rm-head__name">慎重シナリオ</span></div>
+      <div class="rm-card__num">10〜20<span class="u">人</span></div>
+      <p class="rm-card__lbl">3か月のフォロワー純増</p>
+      <div class="rm-rows">
+        <div class="rm-row"><span class="rm-row__lbl">平均リーチ</span><span class="rm-row__val">1,000</span></div>
+        <div class="rm-row"><span class="rm-row__lbl">総リーチ(3か月)</span><span class="rm-row__val">12,000</span></div>
+      </div>
+    </div>
+    <div class="rm-note" style="left: 445px; top: 500px;">
+      <p class="rm-note__profile">プロフィールアクセス <b>約 120〜240</b></p>
+      <p class="rm-note__desc">大きく伸びる企画はないものの、投稿を継続して一定のリーチを得た場合。</p>
+    </div>
+
+    <div class="rm-card rm-card--std rm-card--n3" style="left: 890px; top: 93px;">
+      <div class="rm-head"><span class="rm-head__no">3</span><span class="rm-head__name">標準シナリオ</span><span class="rm-head__tag">合格ライン</span></div>
+      <div class="rm-card__num">約 60<span class="u">人</span></div>
+      <p class="rm-card__lbl">3か月のフォロワー純増</p>
+      <div class="rm-rows">
+        <div class="rm-row"><span class="rm-row__lbl">平均リーチ</span><span class="rm-row__val">2,500</span></div>
+        <div class="rm-row"><span class="rm-row__lbl">総リーチ(3か月)</span><span class="rm-row__val">30,000</span></div>
+      </div>
+    </div>
+    <div class="rm-note" style="left: 890px; top: 407px;">
+      <p class="rm-note__profile">プロフィールアクセス <b>約 600〜750</b></p>
+      <p class="rm-note__desc">「課題・意図・工夫・変化」の企画構成と、プロフィール導線が機能した場合。</p>
+    </div>
+
+    <div class="rm-card rm-card--n4" style="left: 1335px; top: 0;">
+      <div class="rm-head"><span class="rm-head__no">4</span><span class="rm-head__name">挑戦シナリオ</span><span class="rm-head__tag rm-head__tag--buzz">バズ発生</span></div>
+      <div class="rm-card__num">300+<span class="u">人</span></div>
+      <p class="rm-card__lbl">3か月のフォロワー純増(挑戦目標)</p>
+      <div class="rm-rows">
+        <div class="rm-row"><span class="rm-row__lbl">平均リーチ(通常)</span><span class="rm-row__val">2,500</span></div>
+        <div class="rm-row"><span class="rm-row__lbl">総リーチ(3か月)</span><span class="rm-row__val">100,000+</span></div>
+      </div>
+    </div>
+    <div class="rm-note" style="left: 1335px; top: 314px; width: 385px;">
+      <p class="rm-note__profile">プロフィールアクセス <b>約 3,000 以上</b></p>
+      <p class="rm-note__desc">ビフォーアフター等の企画が伸び、1〜2 本が数万リーチに達した場合。</p>
+    </div>
+  </div>
+
+  <div class="deck-footer"><span>GOOD NEW DESIGN × HARUKA FILM</span><span class="pg">05 / 10</span></div>
+</section>
+
+<!-- ============================================================
+     07 / 評価基準 — 数のレンジ + 質の二軸
+     ============================================================ -->
+<section id="s07" class="slide-paper s07">
+  <div class="deck-header">
+    <span class="deck-header__pg">06</span>
+    <span class="deck-header__title">評価基準</span>
+    <span class="deck-header__rule"></span>
+  </div>
+  <h2 class="slide-h2">数と質の <span class="t-mark">二軸</span> で、3か月を評価します。</h2>
+  <p class="slide-lead">フォロワー純増数のレンジで判定しつつ、代理店・企業担当者など「案件につながる相手」が増えているかを併せて確認します。</p>
+
+  <div class="judge-wrap">
+    <div class="judge-list">
+      <div class="judge-row">
+        <span class="judge-row__range">&lt; 30<span class="u">人</span></span>
+        <span class="judge-row__verdict">改善が必要<span class="sub">企画とフックを見直す</span></span>
+      </div>
+      <div class="judge-row">
+        <span class="judge-row__range">30-59<span class="u">人</span></span>
+        <span class="judge-row__verdict">一定の成果<span class="sub">継続しながら改善を続ける</span></span>
+      </div>
+      <div class="judge-row judge-row--pass">
+        <span class="judge-row__range">60+<span class="u">人</span></span>
+        <span class="judge-row__verdict">合格点<span class="sub">標準シナリオの達成ライン</span></span>
+      </div>
+      <div class="judge-row">
+        <span class="judge-row__range">100+<span class="u">人</span></span>
+        <span class="judge-row__verdict">好調<span class="sub">勝ち筋の企画が見えている状態</span></span>
+      </div>
+      <div class="judge-row">
+        <span class="judge-row__range">300+<span class="u">人</span></span>
+        <span class="judge-row__verdict">挑戦目標達成<span class="sub">バズを含む上振れの成功</span></span>
+      </div>
+    </div>
+    <div class="quality-card">
+      <span class="quality-card__eyebrow">QUALITY CHECK</span>
+      <h3 class="quality-card__title">「誰が」フォロワーに<br>なったかを毎月見る</h3>
+      <p class="quality-card__body">プロフィール文や属性から、代理店・企業担当者らしきアカウントの割合を月次で確認します。</p>
+      <div class="quality-card__ex">たとえば純増 40 人でも、うち 10 人が代理店担当者なら ── ビジネス上は合格点相当と評価できます。</div>
+    </div>
+  </div>
+
+  <div class="deck-footer"><span>GOOD NEW DESIGN × HARUKA FILM</span><span class="pg">06 / 10</span></div>
+</section>
+
+<!-- ============================================================
+     08 / 投稿本数の段階設計 — 月 4 本 → 月 8 本
+     ============================================================ -->
+<section id="s08" class="slide-paper s08">
+  <div class="deck-header">
+    <span class="deck-header__pg">07</span>
+    <span class="deck-header__title">投稿本数の段階設計</span>
+    <span class="deck-header__rule"></span>
+  </div>
+  <h2 class="slide-h2">増やすのは、<span class="t-mark">勝ち筋が見えてから</span>。</h2>
+  <p class="slide-lead">本数を 2 倍にしても、フォロワーが必ず 2 倍になるとは限りません。まず 3か月で実測値をつくり、成果の出た企画に絞って月 8 本へ。</p>
+
+  <div class="scale-wrap">
+    <div class="phase-list">
+      <div class="phase-card">
+        <div class="phase-card__eyebrow">PHASE 1<span class="ja">1〜3か月目</span></div>
+        <h3 class="phase-card__title">月 4 本で <em>検証期間</em></h3>
+        <ul>
+          <li>リール月4本 + フィード月4本(週1ペース)</li>
+          <li>標準目標:純増60人 / 挑戦目標:300人以上</li>
+          <li>平均リーチ・遷移率・転換率の実測値を取得</li>
+        </ul>
+      </div>
+      <div class="phase-card phase-card--next">
+        <div class="phase-card__eyebrow">PHASE 2<span class="ja">4か月目以降</span></div>
+        <h3 class="phase-card__title">勝ち筋に絞って <em>月 8 本へ増加</em></h3>
+        <ul>
+          <li>成果の出た企画を中心にリールを週2本へ</li>
+          <li>目標値は「実測値 × 投稿数」で再計算する</li>
+          <li>最初から断定せず、実績を基準に設定</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fx-card">
+      <h3 class="fx-card__title">📈 本数を増やすと期待できる効果</h3>
+      <ol>
+        <li>視聴者との接触機会が増える</li>
+        <li>企画の検証回数が増える</li>
+        <li>成功パターンの発見が早まる</li>
+        <li>バズが発生する機会が増える</li>
+        <li>プロフィールへの流入機会が増える</li>
+      </ol>
+      <p class="fx-card__note">一方で、量を優先して 1 本ごとの質が落ちると<b>平均リーチ自体が下がる</b>リスクも。だから「検証 → 増量」の順番を守ります。</p>
+    </div>
+  </div>
+
+  <div class="deck-footer"><span>GOOD NEW DESIGN × HARUKA FILM</span><span class="pg">07 / 10</span></div>
+</section>
+
+<!-- ============================================================
+     09 / 毎月確認する KPI — 7 つの数字
+     ============================================================ -->
+<section id="s09" class="slide-paper slide-paper--tinted s09">
+  <div class="deck-header">
+    <span class="deck-header__pg">08</span>
+    <span class="deck-header__title">毎月確認する KPI</span>
+    <span class="deck-header__rule"></span>
+  </div>
+  <h2 class="slide-h2">毎月、<span class="t-mark">7 つの数字</span> を定点観測します。</h2>
+  <p class="slide-lead">感覚ではなく同じ指標を毎月測り、仮定値を実測値に置き換えながら翌月の企画に反映します。</p>
+
+  <div class="kpi-grid">
+    <div class="kpi-item">
+      <span class="kpi-item__no">1</span>
+      <div><h3 class="kpi-item__title">リーチ数・平均リーチ</h3><p class="kpi-item__sub">1本ごとのリーチと月間平均</p></div>
+    </div>
+    <div class="kpi-item">
+      <span class="kpi-item__no">2</span>
+      <div><h3 class="kpi-item__title">視聴維持率</h3><p class="kpi-item__sub">冒頭3秒の離脱率を重点確認</p></div>
+    </div>
+    <div class="kpi-item">
+      <span class="kpi-item__no">3</span>
+      <div><h3 class="kpi-item__title">保存数・保存率</h3><p class="kpi-item__sub">ポータル型アカウントの生命線</p></div>
+    </div>
+    <div class="kpi-item">
+      <span class="kpi-item__no">4</span>
+      <div><h3 class="kpi-item__title">プロフィールアクセス数・遷移率</h3><p class="kpi-item__sub">リーチ比でファネルの実測値を更新</p></div>
+    </div>
+    <div class="kpi-item">
+      <span class="kpi-item__no">5</span>
+      <div><h3 class="kpi-item__title">フォロワー純増数・転換率</h3><p class="kpi-item__sub">シナリオとの差分を毎月確認</p></div>
+    </div>
+    <div class="kpi-item">
+      <span class="kpi-item__no">6</span>
+      <div><h3 class="kpi-item__title">フォロワーの属性</h3><p class="kpi-item__sub">代理店・企業担当者らしき割合</p></div>
+    </div>
+    <div class="kpi-item kpi-item--wide">
+      <span class="kpi-item__no">7</span>
+      <div><h3 class="kpi-item__title">DM・問い合わせ・サイトタップ</h3><p class="kpi-item__sub">案件につながる「兆候」を数える。件数ゼロでも増減の傾向を記録する</p></div>
+      <span class="kpi-item__tag">LEAD SIGNAL</span>
+    </div>
+  </div>
+
+  <div class="deck-footer"><span>GOOD NEW DESIGN × HARUKA FILM</span><span class="pg">08 / 10</span></div>
+</section>
+
+<!-- ============================================================
+     10 / 改善の打ち手 — 5 つ
+     ============================================================ -->
+<section id="s10" class="slide-paper s10">
+  <div class="deck-header">
+    <span class="deck-header__pg">09</span>
+    <span class="deck-header__title">改善の打ち手</span>
+    <span class="deck-header__rule"></span>
+  </div>
+  <h2 class="slide-h2">数字が鈍いときの、<span class="t-mark">5 つの打ち手</span>。</h2>
+  <p class="slide-lead">月次の KPI を見て、この 5 つのどこを直すかを決めます。全部やるのではなく、詰まっているステップに絞って手を入れます。</p>
+
+  <div class="act-list">
+    <div class="act-row">
+      <span class="act-row__icon">⏱️</span>
+      <h3 class="act-row__title">冒頭 3 秒のフック改善</h3>
+      <p class="act-row__sub">完成品からではなく「課題」や「ビフォー」から見せ、続きを見る理由を作る</p>
+    </div>
+    <div class="act-row">
+      <span class="act-row__icon">🔖</span>
+      <h3 class="act-row__title">保存される情報密度</h3>
+      <p class="act-row__sub">「デザインの参考にしたい」と思える密度にし、キャプションで補足解説を加える</p>
+    </div>
+    <div class="act-row">
+      <span class="act-row__icon">🗂️</span>
+      <h3 class="act-row__title">プロフィールの受け皿整備</h3>
+      <p class="act-row__sub">ハイライトを実績カテゴリ別に整理し、3秒で実力を判断できる状態にする</p>
+    </div>
+    <div class="act-row">
+      <span class="act-row__icon">🔁</span>
+      <h3 class="act-row__title">伸びた企画の横展開</h3>
+      <p class="act-row__sub">リーチ上位 25% の共通点(業種・見せ方・フック)を翌月の企画に反映する</p>
+    </div>
+    <div class="act-row">
+      <span class="act-row__icon">🤝</span>
+      <h3 class="act-row__title">リール × フィードの連携</h3>
+      <p class="act-row__sub">伸びた実績をカルーセルで詳細解説し、保存とフォローの受け皿にする</p>
+    </div>
+  </div>
+
+  <div class="deck-footer"><span>GOOD NEW DESIGN × HARUKA FILM</span><span class="pg">09 / 10</span></div>
+</section>
+
+<!-- ============================================================
+     11 / 進め方のお約束 — クロージング
+     ============================================================ -->
+<section id="s11" class="slide-paper s11">
+  <div class="deck-header">
+    <span class="deck-header__pg">10</span>
+    <span class="deck-header__title">進め方のお約束</span>
+    <span class="deck-header__rule"></span>
+  </div>
+  <h2 class="slide-h2">まず 3か月、<span class="t-mark">数字で検証</span> から始めます。</h2>
+  <p class="slide-lead">シミュレーションは出発点です。3 つのお約束のもとで運用し、実測値でこの資料を毎月更新していきます。</p>
+
+  <div class="promise-grid">
+    <div class="promise-card">
+      <span class="promise-card__no">PROMISE 01</span>
+      <h3 class="promise-card__title">数値はすべて仮定値</h3>
+      <p class="promise-card__body">成果の保証ではなく計画の仮置き。1か月目から実測値で差し替え、精度を上げていきます。</p>
+    </div>
+    <div class="promise-card">
+      <span class="promise-card__no">PROMISE 02</span>
+      <h3 class="promise-card__title">判断は 3か月分のデータで</h3>
+      <p class="promise-card__body">最初の 3か月は検証期間。単月の上下で一喜一憂せず、データが揃ってから方針を判断します。</p>
+    </div>
+    <div class="promise-card">
+      <span class="promise-card__no">PROMISE 03</span>
+      <h3 class="promise-card__title">数より、案件につながる質</h3>
+      <p class="promise-card__body">フォロワー数だけでなく、代理店・企業担当者が増えているかを二軸で評価し続けます。</p>
+    </div>
+  </div>
+
+  <div class="sum-close">
+    <span class="sum-close__logo">GOOD NEW DESIGN</span>
+    <p class="sum-close__line">実績が営業する、ポータル型アカウントへ。</p>
+  </div>
+
+  <div class="deck-footer"><span>GOOD NEW DESIGN × HARUKA FILM</span><span class="pg">10 / 10</span></div>
+</section>
+
+</deck-stage>
+<script src="./_design-system/deck-stage.js"></script>
+</body>
+</html>
